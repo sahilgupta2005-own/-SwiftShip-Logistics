@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SwiftShip · Risk overview</title>
+<link rel="stylesheet" href="style.css">
+<header><nav><strong><svg width="34" height="30" viewBox="0 0 34 30" aria-hidden="true"><path fill="#8af3cf" d="M0 5h30l-5 6H6zm8 9h24L20 28h-9l7-8h-5z"/></svg>SwiftShip</strong>
+<button onclick="home()">Overview</button><button onclick="quarantine()">Quarantine <span id="count"></span></button><small>Demo workspace</small></nav></header>
+<main>
+<section class="flex"><div><h1>Shipment risk</h1><div class="muted">1–30 Dec 2026 &nbsp; / &nbsp; As of 23:59 UTC &nbsp; / &nbsp; USD</div></div>
+<button class="dark" onclick="quarantine()">View quarantined records</button></section>
+<section id="metrics"></section>
+<section id="breakdown"></section>
+<section class="flex filters"><div id="filters"></div><button onclick="home()">Clear filters</button></section>
+<section class="panel">
+<div class="flex"><h2>Exception queue <span id="num"></span></h2><small>Filters apply to this queue · Select a row for evidence</small></div>
+<div class="scroll"><table><thead><tr><th>Order</th><th>Carrier</th><th>Tier</th><th>Exception</th><th>Reason</th><th>At risk</th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+<footer>All amounts are modeled exposure for the full synthetic batch. No payments or claims have been made.</footer>
+</main>
+<dialog><section class="flex"><h2 id="title"></h2><button onclick="dlg.close()">Close</button></section><div id="body"></div></dialog>
+<script src="data.js"></script><script src="app.js"></script>
+</html>
