@@ -8,8 +8,8 @@
 
 ## 1. Problem Overview
 
-[Describe the three disconnected systems, the financial
-problems they cause and how your dashboard helps.]
+Describe the three disconnected systems, the financial
+problems they cause and how your dashboard helps.
 
 ## 2. Key Findings and Monthly Savings Opportunity
 
@@ -40,16 +40,16 @@ problems they cause and how your dashboard helps.]
 | 2 | Verify contracted billing rates | $2,325 |
 | 3 | Prevent duplicate invoices | $820 |
 
-[Explain which actions should be prioritized and how much
+Explain which actions should be prioritized and how much
 of the monthly exposure could realistically be prevented
-or recovered.]
+or recovered.
 
 ---
 
 ## 3. Day 1 Action Plan
 
-[Describe the immediate responsibilities of the Operations,
-Finance and Logistics teams.]
+Describe the immediate responsibilities of the Operations,
+Finance and Logistics teams.
 
 ---
 
@@ -68,15 +68,15 @@ Finance and Logistics teams.]
 
 ### 5.1 Carrier Feed Failure
 
-[Write the steps for identifying a tracking failure,
+Write the steps for identifying a tracking failure,
 contacting the carrier, obtaining backup information
-and confirming recovery.]
+and confirming recovery.
 
 ### 5.2 Quarantined Records
 
-[Write the steps for reviewing rejected records,
+Write the steps for reviewing rejected records,
 correcting errors, reloading data and escalating
-unresolved issues.]
+unresolved issues.
 
 ---
 
@@ -92,15 +92,15 @@ unresolved issues.]
 | Unresolved Quarantined Records | 3 | 0 |
 | Verified Billing Recovery | Unconfirmed | 50% of eligible overcharges |
 
-[Explain how the teams will measure progress and
-verify actual financial recovery.]
+Explain how the teams will measure progress and
+verify actual financial recovery.
 
 ---
 
 ## 7. Conclusion
 
-[Summarize the expected business improvements and
-the next steps for SwiftShip Logistics.]
+Summarize the expected business improvements and
+the next steps for SwiftShip Logistics.
 
 ---
 
